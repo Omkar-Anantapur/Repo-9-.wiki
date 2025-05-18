@@ -1,7 +1,7 @@
 
 # TEAM-09 Bot Development Documentation
 
-## ✅ Evaluation Table
+##  Evaluation Table
 
 | #  | Questions                                                              | Answers                                      | Objective | Function | Constraint |
 |----|------------------------------------------------------------------------|----------------------------------------------|-----------|----------|------------|
@@ -23,7 +23,7 @@
 
 ---
 
-## 📌 Problem Definition Versions
+##  Problem Definition Versions
 
 ### Version 1
 > The bot should ensure easy remote control operation and should be capable of plucking objects quickly and easily. It must also stay balanced while working and be cost-effective to build.
