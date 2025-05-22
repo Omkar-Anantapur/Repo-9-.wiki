@@ -16,16 +16,7 @@
 ---
 
 ### Activity 3 – Morphological Chart
-
-| Serial No. | Subfunctions              | Means 1 ![](url1)       | Means 2 ![](url2)       | Means 3 ![](url3)       | Means 4 ![](url4)       |
-|------------|---------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| 1          | Movement towards the object | ![](url1a)              | ![](url1b)              | ![](url1c)              | ![](url1d)              |
-| 2          | Detection of object         | ![](url2a)              | ![](url2b)              | ![](url2c)              | ![](url2d)              |
-| 3          | Extending the arm           | ![](url3a)              | ![](url3b)              | ![](url3c)              | ![](url3d)              |
-| 4          | Gripping the object         | ![](url4a)              | ![](url4b)              | ![](url4c)              | ![](url4d)              |
-| 5          | Plucking the object         | ![](url5a)              | ![](url5b)              | ![](url5c)              | ![](url5d)              |
-| 6          | Storing the object          | ![](url6a)              | ![](url6b)              | ![](url6c)              | ![](url6d)              |
-| 7          | Feedback to user            | ![](url7a)              | ![](url7b)              | ![](url7c)              | ![](url7d)              |
+![Screenshot 2025-05-22 110314](https://github.com/user-attachments/assets/c5725e4a-759e-4165-aef5-fc0352029a44)
 
 ### Concept Design
 
@@ -42,4 +33,6 @@
 ---
 
 ### Activity 2 - Function Tree (Paste Image Below)
-*Image Placeholder Here*
+
+![image](https://github.com/user-attachments/assets/e9f6282d-f01c-48b4-b39e-e8d0432b983b)
+
